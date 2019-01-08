@@ -1,3 +1,1 @@
-# API
-
-## Interface description
+# Interface description
