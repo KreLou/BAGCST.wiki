@@ -15,7 +15,7 @@ WebHost.CreateDefaultBuilder(args)
 Hint: You can replace localhost with you local-ip. But then you have to change it on step 7 also.
 6. Save the file and start the server: `dotnet run`
 
-# How to connect to the api
+### How to connect to the api
 7. Open the file `environment.ts` and set the apiURL to:
 ```ts
 export const environment = {
